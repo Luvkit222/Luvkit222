@@ -1,7 +1,3 @@
-<p align="center">
-  <a href="https://luvkit222.github.io/"><img src="https://luvkit222.github.io/avatar.png" alt="Luvkit logo" width="120"></a>
-</p>
-
 <h1 align="center">Luvkit</h1>
 
 <p align="center">Apps, videos and tools, made with love.</p>
