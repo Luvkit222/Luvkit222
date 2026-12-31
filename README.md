@@ -5,6 +5,8 @@
 <p align="center">
   <a href="https://luvkit222.github.io/"><b>All links</b></a>
   &nbsp;·&nbsp;
+  <a href="https://discord.gg/cEKeZqtp22">Discord</a>
+  &nbsp;·&nbsp;
   <a href="https://ko-fi.com/luvkit222">Support on Ko-fi</a>
   &nbsp;·&nbsp;
   <a href="https://luvkit222.gumroad.com">Store</a>
@@ -20,4 +22,4 @@
 
 ## Say hi
 
-New apps and updates land on the [links page](https://luvkit222.github.io/) first.
+Questions, ideas, or just want to chat? Join the [Discord server](https://discord.gg/cEKeZqtp22). New apps and updates land on the [links page](https://luvkit222.github.io/) first.
